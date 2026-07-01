@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dates</title>
+    <link rel="stylesheet" href="static/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <div class="wrapper">
+          <a href="index.html" class="brand">Stomatologist</a>
+
+          <nav class="navigation" id="navigation">
+            <a href="#" class="navigation__item">Услуги</a>
+            <a href="doctors.html" class="navigation__item">Специалисты</a>
+            <a href="#contacts" class="navigation__item">Контакты</a>
+
+            <a href="doctors.html" class="action-btn mobile-btn">Записаться</a>
+          </nav>
+
+          <button class="action-btn desktop-btn">Записаться</button>
+
+          <button class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="backdrop" id="backdrop"></div>
+    </header>
+    <main class="main">
+      <div class="success-modal" id="successModal">
+        <div class="success-modal__overlay"></div>
+
+        <div class="success-modal__window">
+          <div class="success-modal__icon">✓</div>
+
+          <h3 class="success-modal__title">Запись подтверждена</h3>
+
+          <p class="success-modal__text">
+            Вы успешно записаны на
+            <strong id="modalDate"></strong>
+            в
+            <strong id="modalTime"></strong>
+          </p>
+
+          <button class="success-modal__button" id="closeModal">Отлично</button>
+        </div>
+      </div>
+      <section class="booking">
+        <div class="container">
+          <div class="booking__card">
+            <div class="booking__left">
+              <span class="booking__badge"> Онлайн запись </span>
+
+              <h2 class="booking__title">
+                Запишитесь на прием к Михаилу Плотникову
+              </h2>
+
+              <p class="booking__text">
+                Выберите удобный день и время приема. После отправки заявки мы
+                свяжемся с вами для подтверждения записи.
+              </p>
+
+              <div class="booking__doctor">
+                <img
+                  src="static/images/smiling-doctor-dental-office.jpg"
+                  alt=""
+                />
+
+                <div>
+                  <h3>Михаил Плотников</h3>
+                  <span>Главный врач-хирург</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="booking__right">
+              <div class="booking__days">
+                <button class="booking-day active">15 июл</button>
+                <button class="booking-day">16 июл</button>
+                <button class="booking-day">17 июл</button>
+                <button class="booking-day">18 июл</button>
+                <button class="booking-day">19 июл</button>
+                <button class="booking-day">20 июл</button>
+              </div>
+
+              <div class="booking__times">
+                <button class="booking-time">09:00</button>
+                <button class="booking-time">10:00</button>
+                <button class="booking-time">11:00</button>
+                <button class="booking-time">12:00</button>
+                <button class="booking-time">13:00</button>
+                <button class="booking-time">14:00</button>
+                <button class="booking-time">15:00</button>
+                <button class="booking-time">16:00</button>
+              </div>
+
+              <div class="booking__summary">
+                <p>
+                  Дата:
+                  <strong id="selectedDay">15 июл</strong>
+                </p>
+
+                <p>
+                  Время:
+                  <strong id="selectedTime">—</strong>
+                </p>
+              </div>
+
+              <button id="confirmBooking" class="btn action-btn">Подтвердить запись</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer__body">
+          <div class="site-footer__info">
+            <a href="#" class="site-footer__logo"> Stomatologist </a>
+
+            <p class="site-footer__description">
+              Современная стоматология, объединяющая технологии, комфорт и
+              заботу о пациентах.
+            </p>
+          </div>
+
+          <div class="site-footer__menus">
+            <div class="footer-group">
+              <button class="footer-group__toggle">Разделы</button>
+
+              <div class="footer-group__content">
+                <a href="#">Главная</a>
+                <a href="#">Услуги</a>
+                <a href="#">Специалисты</a>
+                <a href="#">Контакты</a>
+              </div>
+            </div>
+
+            <div id="contacts" class="footer-group">
+              <button class="footer-group__toggle">Контакты</button>
+
+              <div class="footer-group__content">
+                <a href="tel:+79999999999"> +7 (999) 999-99-99 </a>
+
+                <a href="mailto:hello@Stomatologist.ru">
+                  hello@Stomatologist.ru
+                </a>
+
+                <span> ул. Центральная, 15 </span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <span> © 2026 Stomatologist </span>
+
+          <span> Все права защищены </span>
+        </div>
+      </div>
+    </footer>
+    <script src="static/js/dates.js"></script>
+    <script src="static/js/main.js"></script>
+  </body>
+</html>
